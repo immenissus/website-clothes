@@ -1,0 +1,16 @@
+node_modules/
+.next/
+out/
+.agents/
+
+.taste-skill/*
+!.taste-skill/waivers.json
+
+test-results/
+playwright-report/
+*.tsbuildinfo
+*.log
+
+/*.png
+.env*
+!.env.example

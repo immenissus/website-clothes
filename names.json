@@ -1,0 +1,22 @@
+{
+  "searched": true,
+  "date": "2026-12-10",
+  "tool": "DuckDuckGo HTML (direct fetch); websearch tool unavailable (HTTP 402)",
+  "rejected": [
+    {
+      "name": "Veranne",
+      "query": "\"Veranne\" fashion brand",
+      "result": "First page returned Veranne Brand (Instagram), 'Veranne — Premium Fashion, Accessories & Home Store', 'Véranne Brand' (Brazil), 'Véranne' official site — real fashion businesses.",
+      "reason": "Exact name is in use by several fashion brands."
+    }
+  ],
+  "searched_but_blocked": [
+    { "name": "Ostrelle", "note": "DDG returned an anti-bot page (HTTP 202); Bing returned only unrelated locale results. No same-trade business surfaced in any response." }
+  ],
+  "chosen": {
+    "name": "Ostrelle",
+    "kind": "coined, not a dictionary word",
+    "evidence": "No fashion business or person named Ostrelle appeared in any result page returned before the search engines blocked automated queries.",
+    "domain": "not purchased; canonical URL intentionally omitted until the client supplies one"
+  }
+}

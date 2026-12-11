@@ -1,0 +1,7 @@
+[
+  {
+    "check": "copy-headings",
+    "target": "The belted trench coat",
+    "reason": "The repeated h3 titles are actual catalogue product names in linked product cards; the checker does not classify the tile cards as product headings."
+  }
+]
