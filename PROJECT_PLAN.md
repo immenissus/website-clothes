@@ -69,12 +69,12 @@ See `SITE_STRUCTURE.md`. Homepage and `/collections/new-arrivals` are the visual
 | Phase | Scope | Status |
 | --- | --- | --- |
 | 1 | Recon, skills, MCP, planning docs, brand, copy deck | Complete |
-| 2 | Design tokens, header/footer, homepage, New Arrivals grid | Complete; final Taste gate remains |
+| 2 | Design tokens, header/footer, homepage, New Arrivals grid | Complete; homepage Taste gate passed with one documented waiver |
 | 3 | PDP, collection filters/sort, search, cart, content pages | Complete |
 | 4 | Demo commerce adapter; production adapter interface | Demo behavior complete; production adapter not configured |
-| 5 | Responsive refinement at 1440/1280/1024/768/390/375 | In progress; phone-width routes verified |
-| 6 | Playwright checks, a11y, Vercel guidelines audit, gate | Playwright/typecheck passed; Taste gate and guidelines review in progress |
-| 7 | README, ASSET_CREDITS, TOOLING, screenshots, report | In progress |
+| 5 | Responsive refinement at 1440/1280/1024/768/390/375 | In progress; all routes passed the 390px overflow test; full visual viewport review remains |
+| 6 | Playwright checks, a11y, Vercel guidelines audit, gate | Build, typecheck, 14 Playwright tests and homepage Taste gate passed; collection/PDP review remains |
+| 7 | README, ASSET_CREDITS, TOOLING, screenshots, report | Documentation complete; final screenshots and verification record remain |
 
 ## 7. Risks and mitigations
 

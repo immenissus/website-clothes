@@ -1,6 +1,6 @@
 # Tooling — Ostrelle
 
-Installed and verified on 2026-12-10 (see PROJECT_PLAN.md §2 for the preflight).
+Installed and verified on 2026-12-11 (see PROJECT_PLAN.md §2 for the preflight).
 
 ## Runtime
 
@@ -52,6 +52,27 @@ session's Playwright toolset is used for browser checks in the meantime.
 
 ## Project dependencies
 
-Documented in `README.md` after installation (Next.js, React, TypeScript, Playwright test runner).
+Next.js, React, TypeScript and the Playwright test runner are recorded in `package.json` and
+documented in `README.md`.
 No UI kit, icon pack, animation library or CSS framework is added — the Taste Skill kit is the
 design system.
+
+## Verification
+
+Last recorded run on 2026-12-11:
+
+| Check | Result |
+| --- | --- |
+| `npm run build` | Passed; routes statically exported to `out/` |
+| `npm run typecheck` | Passed |
+| `npm run test:e2e` | 14 tests passed |
+| Taste Skill homepage gate | `GATE: PASS`; one documented product-title false-positive waiver |
+
+The Taste gate still reports non-blocking warnings for the sample photography, motion/section
+rhythm and mailto form handoffs. Visual checks for the collection and product pages, final
+responsive screenshots and the complete Vercel guideline pass remain to be recorded.
+
+The project-scoped skill files and Taste reports are local tooling state and are not committed.
+Reinstall the skills using the commands above when setting up another checkout. The `playwright`
+MCP entry is configured in `opencode.json`, but the current OpenCode session previously reported
+it as pending; the local Playwright test runner is verified and used for browser tests.
